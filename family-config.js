@@ -1,1 +1,1 @@
-window.FAMILY_LEARNING_APP={"app_id": "deutsch-svetlana", "child_id": "svetlana", "child_name": "Svetlana", "material_version": "1.0.0-family1", "mount_selector": "#dk6-integration-slot", "progress_keys": ["deutsch-klasse6.state.v1"]};
+window.FAMILY_LEARNING_APP={"app_id": "deutsch-svetlana", "child_id": "svetlana", "child_name": "Svetlana", "subject": "Deutsch · Klasse 6", "material_version": "1.0.0-family1", "mount_selector": "#dk6-integration-slot", "progress_keys": ["deutsch-klasse6.state.v1"]};
