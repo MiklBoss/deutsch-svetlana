@@ -4,7 +4,7 @@
  * - Kein skipWaiting/clients.claim: Die neue Version übernimmt erst beim nächsten Öffnen,
  *   damit kein offener Entwurf durch einen erzwungenen Neustart verloren geht. */
 'use strict';
-var VERSION = '1.0.0-1d7e1ea85b';
+var VERSION = '1.0.0-73f19c7e29';
 var PREFIX = 'deutsch-klasse6-';
 var CACHE = PREFIX + VERSION;
 var ASSETS = [
