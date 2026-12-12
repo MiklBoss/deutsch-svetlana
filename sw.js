@@ -1,7 +1,7 @@
 // Replace only this app's static cache. No reload of an active lesson or draft.
 const PREFIX = 'deutsch-klasse6-';
-const CACHE = PREFIX + 'device-76baaf016907';
-const ASSETS = ["./family-config.js", "./family-learning.js", "./family-adapter.js", "./family-map.js", "./", "./index.html", "./manifest.webmanifest", "./css/app.css", "./js/check.js", "./js/store.js", "./js/app.js", "./js/data/base.js", "./js/data/lessons-01-03.js", "./js/data/lessons-04-06.js", "./js/data/lessons-07-09.js", "./js/data/lessons-10-12.js", "./js/data/texts.js", "./js/data/writing-oral.js", "./js/data/exams.js", "./icons/favicon.svg", "./icons/favicon-32.png", "./icons/apple-touch-icon.png", "./icons/icon-192.png", "./icons/icon-512.png", "./icons/icon-maskable-512.png", "./family-learning-v3.js?v=f7f95edbed45", "./vendor/jsQR-1.4.0.js"];
+const CACHE = PREFIX + 'device-ee3d68c0ee2a';
+const ASSETS = ["./family-config.js", "./family-learning.js", "./family-adapter.js", "./family-map.js", "./", "./index.html", "./manifest.webmanifest","./install.webmanifest", "./css/app.css", "./js/check.js", "./js/store.js", "./js/app.js", "./js/data/base.js", "./js/data/lessons-01-03.js", "./js/data/lessons-04-06.js", "./js/data/lessons-07-09.js", "./js/data/lessons-10-12.js", "./js/data/texts.js", "./js/data/writing-oral.js", "./js/data/exams.js", "./icons/favicon.svg", "./icons/favicon-32.png", "./icons/apple-touch-icon.png", "./icons/icon-192.png", "./icons/icon-512.png", "./icons/icon-maskable-512.png", "./family-learning-v3.js?v=f7f95edbed45", "./vendor/jsQR-1.4.0.js"];
 self.addEventListener('install',event=>event.waitUntil(
   caches.open(CACHE).then(cache=>cache.addAll(ASSETS.map(url=>new Request(url,{cache:'reload'})))).then(()=>self.skipWaiting())
 ));
